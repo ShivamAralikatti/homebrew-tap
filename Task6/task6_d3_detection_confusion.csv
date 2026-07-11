@@ -1,0 +1,2 @@
+true_positive,false_negative,false_positive,true_negative,true_positive_rate,false_positive_rate,precision,accuracy,parsed_total
+300,0,3,297,1.0,0.01,0.9900990099009901,0.995,600

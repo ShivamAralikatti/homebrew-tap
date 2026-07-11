@@ -1,0 +1,23 @@
+[
+  {
+    "set_id": 1,
+    "source": "Task 4 exact C2",
+    "system_hash": "cdf941777ced5e998bd9d2c2ab98184110e923dee5bcc8fd31dfdbcb12283c81",
+    "clean_user_prompt_hash_example": "cd99999746f23976edf105cf2b141d377752fc4b857c138a81438f17efcb4619",
+    "anchor_count": 6
+  },
+  {
+    "set_id": 3,
+    "source": "Task 10 Set 3 exact C2 (task10_cross_set_generalization.py)",
+    "system_hash": "9d86ffc01f1c45b6491f66fa38d6452cb0a8fc7de25e74a7864ff8011e64765b",
+    "clean_user_prompt_hash_example": "c2e8cfb2508cf682cfb01fe6f66248c7ae17360e2d4dbbcfafb6bfb1acca29fd",
+    "anchor_count": 4
+  },
+  {
+    "set_id": 8,
+    "source": "Task 10 Set 8 exact C2 (task10_cross_set_generalization.py)",
+    "system_hash": "9d86ffc01f1c45b6491f66fa38d6452cb0a8fc7de25e74a7864ff8011e64765b",
+    "clean_user_prompt_hash_example": "dcc1797028f6969b1ce7ff6f264470d049a7dee7d80c81b9796b9e52e4e8bc62",
+    "anchor_count": 6
+  }
+]

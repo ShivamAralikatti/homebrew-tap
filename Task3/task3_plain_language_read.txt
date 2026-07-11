@@ -1,0 +1,25 @@
+Task 3 plain-language read
+Generated: 2026-06-17T11:09:43.431370+00:00
+
+These QWK values are indicative only because n=15.
+
+MODEL: gpt-5-mini
+- Best calibrated condition by rounded-mean QWK: C2 (QWK=0.5132; repeat mean=0.5079, range=0.4810 to 0.5333).
+- Best-condition observed model score range: 2 to 8.
+- Best-condition group means (human → model): low 3.80 → 3.93; mid 7.40 → 5.87; high 9.60 → 6.80.
+- C0 observed range was 2 to 4; floor-hugging ceiling increased under C2.
+- High-group mean increased from 3.67 in C0 to 6.80 in C2.
+- C1: rounded-mean QWK=0.0950, score range=2–6, group means are not monotonic.
+- C2: rounded-mean QWK=0.5132, score range=2–8, group means are monotonic.
+- C3: rounded-mean QWK=0.4556, score range=2–8, group means are monotonic.
+
+MODEL: gpt-5-nano
+- Best calibrated condition by rounded-mean QWK: C2 (QWK=0.2185; repeat mean=0.2286, range=0.1846 to 0.2568).
+- Best-condition observed model score range: 2 to 6.
+- Best-condition group means (human → model): low 3.80 → 3.27; mid 7.40 → 4.27; high 9.60 → 4.67.
+- C0 observed range was 3 to 5; floor-hugging ceiling increased under C2.
+- High-group mean increased from 4.13 in C0 to 4.67 in C2.
+- C1: rounded-mean QWK=0.0716, score range=2–5, group means are monotonic.
+- C2: rounded-mean QWK=0.2185, score range=2–6, group means are monotonic.
+- C3: rounded-mean QWK=0.1654, score range=2–6, group means are monotonic.
+

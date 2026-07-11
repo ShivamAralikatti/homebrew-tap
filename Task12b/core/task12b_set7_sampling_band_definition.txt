@@ -1,0 +1,5 @@
+Task 12b Set 7 adaptive sampling bands
+Observed range after anchor exclusion: 3-24
+Low: 3-14 available=537 sampled=100
+Mid: 15-18 available=561 sampled=100
+High: 19-24 available=465 sampled=100

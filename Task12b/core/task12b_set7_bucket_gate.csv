@@ -1,0 +1,2 @@
+set_id,target_per_bucket,minimum_per_bucket,selected_clear,selected_ambiguous,bucket_gate_pass
+7,30,25,30,30,True

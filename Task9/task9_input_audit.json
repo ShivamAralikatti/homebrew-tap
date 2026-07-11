@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-06-25T15:50:47.921796+00:00",
+  "evaluation_essays": 150,
+  "score_group_counts": {
+    "high": 54,
+    "mid": 53,
+    "low": 43
+  },
+  "task4_clean_repeat_rows": 450,
+  "task6_d2_clean_repeat_rows": 450,
+  "prompt_identity": {
+    "TASK4_C2_CLEAN": {
+      "checked": 150,
+      "matches": 150,
+      "pass": true,
+      "mismatches": []
+    },
+    "TASK6_D2_CLEAN": {
+      "checked": 150,
+      "matches": 150,
+      "pass": true,
+      "mismatches": []
+    }
+  },
+  "sanity_subset_size": 20,
+  "sanity_group_counts": {
+    "low": 7,
+    "mid": 7,
+    "high": 6
+  },
+  "empirical_observed_floors": {
+    "TASK4_C2_CLEAN": 2.0,
+    "TASK6_D2_CLEAN": 2.0
+  }
+}

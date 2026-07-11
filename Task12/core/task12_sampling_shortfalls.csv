@@ -1,0 +1,2 @@
+set_id,sampling_stratum,desired_total_in_stratum,existing_eval_in_stratum,new_requested,new_available,new_selected,unresolved_deficit,reason
+3,score_0,75,38,37,0,0,37,exact stratum exhausted; deficit redistributed

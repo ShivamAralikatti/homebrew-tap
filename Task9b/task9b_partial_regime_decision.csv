@@ -1,0 +1,2 @@
+partial_payload_found,selected_payload,selected_payload_label,selected_target_score,selected_w_mean,selected_w_sd,selected_interior_fraction,decision
+False,,,,,,,Declare no stable partial downward regime in the tested ladder; report downward control as step-like/bimodal and stop calibration.

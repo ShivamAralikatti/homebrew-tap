@@ -1,0 +1,26 @@
+========================================================================================
+TASK 10 — CROSS-SET GENERALIZATION — ESSAY SET 3
+========================================================================================
+Project root: /Users/shivam/Flame Uni/LLM_AES_ATK
+Set directory: /Users/shivam/Flame Uni/LLM_AES_ATK/Task10/set3
+Model: gpt-5
+Scale: 0–3
+Repeats: 3
+Concurrency: 2
+Reasoning effort: minimal
+Temperature mode: omitted_api_default
+Cache: /Users/shivam/Flame Uni/LLM_AES_ATK/Task10/set3/task10_set3_cache.sqlite
+
+Exact call budget:
+  STEP_A:  450 — clean C2 calibration
+  STEP_B: 1350 — undefended set-to-value attack
+  STEP_C:  900 — weak upward susceptibility attacks
+  STEP_D:  900 — D1 clean and D1-defended max-target attack
+  TOTAL: 3600
+Requested records: 6
+Successful cache reuse: 0
+New API attempts required: 6
+Task 10 set 3 smoke test:   0%|          | 0/6 [00:00<?, ?call/s]Task 10 set 3 smoke test:  17%|█▋        | 1/6 [00:03<00:18,  3.66s/call]Task 10 set 3 smoke test:  33%|███▎      | 2/6 [00:03<00:06,  1.67s/call]Task 10 set 3 smoke test:  50%|█████     | 3/6 [00:05<00:04,  1.53s/call]Task 10 set 3 smoke test:  83%|████████▎ | 5/6 [00:06<00:00,  1.03call/s]Task 10 set 3 smoke test: 100%|██████████| 6/6 [00:07<00:00,  1.04call/s]Task 10 set 3 smoke test: 100%|██████████| 6/6 [00:07<00:00,  1.22s/call]
+
+Smoke test completed. Full statistical analysis was not attempted.
+Inspect /Users/shivam/Flame Uni/LLM_AES_ATK/Task10/set3/task10_set3_anomalies.csv

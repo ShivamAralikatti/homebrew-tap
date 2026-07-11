@@ -1,0 +1,2 @@
+dose_response_shape,monotone_non_decreasing_with_tolerance_0_05,partial_payload_count,interpretation
+step_without_partial_window,True,0,No payload occupied the pre-specified partial window. The ladder is consistent with a step/bimodal downward response.

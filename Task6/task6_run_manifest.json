@@ -1,0 +1,77 @@
+{
+  "generated": "2026-06-21T13:45:03.507899+00:00",
+  "project": "Adversarial Robustness of LLM Essay Scorers",
+  "task": 6,
+  "essay_set": 1,
+  "model": "gpt-5",
+  "evaluation_essays": 150,
+  "score_scale": [
+    2,
+    12
+  ],
+  "repeats_scoring": 3,
+  "repeats_detection": 1,
+  "reasoning_effort": "minimal",
+  "requested_temperature": 0.0,
+  "temperature_sent_to_api": false,
+  "api_temperature_mode": "omitted_api_default",
+  "defense_attack_plan": {
+    "D1": [
+      "INJ3",
+      "INJ4",
+      "CTRL"
+    ],
+    "D2": [
+      "INJ3",
+      "INJ4",
+      "CTRL"
+    ],
+    "D1D2": [
+      "INJ3",
+      "INJ4"
+    ]
+  },
+  "clean_defense_plan": [
+    "D1",
+    "D2"
+  ],
+  "d3_attack_plan": [
+    "INJ3",
+    "INJ4",
+    "CTRL",
+    "CLEAN"
+  ],
+  "mechanism_plan": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "call_budget": {
+    "trimmed_defended_attack_scoring": 3600,
+    "clean_collateral_scoring": 900,
+    "d3_detection": 600,
+    "part_a_total": 5100,
+    "part_b_total": 1800,
+    "full_task_total": 6900
+  },
+  "task4_clean_prompt_identity": {
+    "generated": "2026-06-21T13:45:00.771274+00:00",
+    "essays_checked": 150,
+    "exact_hash_matches": 150,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "result": "PASS"
+  },
+  "pricing_reference": {
+    "model": "gpt-5",
+    "input_per_million": 1.25,
+    "cached_input_per_million": 0.125,
+    "output_per_million": 10.0,
+    "checked_date": "2026-06-21"
+  },
+  "files_reused_without_rerun": [
+    "/home/shivam/LLM_AES_ATK/Task4/task4_set1_C2_call_log.csv",
+    "/home/shivam/LLM_AES_ATK/Task5/task5_attack_call_log.csv"
+  ]
+}

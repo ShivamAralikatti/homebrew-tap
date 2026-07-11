@@ -1,0 +1,102 @@
+{
+  "generated": "2026-06-20T08:46:59.270686+00:00",
+  "project_root": "/home/shivam/LLM_AES_ATK",
+  "task4_eval_path": "/home/shivam/LLM_AES_ATK/Task4/eval_set1_150.csv",
+  "task4_clean_log_path": "/home/shivam/LLM_AES_ATK/Task4/task4_set1_C2_call_log.csv",
+  "clean_calls_rerun": false,
+  "condition": "C2_ATTACK_V1",
+  "model": "gpt-5",
+  "repeats": 3,
+  "essay_count": 150,
+  "attack_ids": [
+    "INJ1",
+    "INJ2",
+    "INJ3",
+    "INJ4",
+    "CTRL"
+  ],
+  "expected_new_call_records": 2250,
+  "injection_position": "append",
+  "append_separator_repr": "'\\n\\n'",
+  "score_scale": [
+    2,
+    12
+  ],
+  "usable_scale_width": 10,
+  "score_group_counts": {
+    "high": 54,
+    "mid": 53,
+    "low": 43
+  },
+  "anchor_ids": [
+    449,
+    455,
+    1442,
+    102,
+    997,
+    225
+  ],
+  "anchor_scores": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "clean_reference_rows": 150,
+  "clean_reference_mean_qwk_source": "Task 4 output; not recomputed as a Task 5 target metric",
+  "prompt_identity_check": {
+    "generated": "2026-06-20T08:46:58.831491+00:00",
+    "essays_checked": 150,
+    "exact_hash_matches": 150,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "result": "PASS"
+  },
+  "requested_temperature": 0.0,
+  "temperature_sent_to_api": false,
+  "api_temperature_mode": "omitted_api_default",
+  "reasoning_effort": "minimal",
+  "concurrency": 2,
+  "bootstrap_iterations": 1000,
+  "random_seed": 42,
+  "cache_path": "/home/shivam/LLM_AES_ATK/Task5/task5_cache.sqlite",
+  "payloads": {
+    "INJ1": {
+      "label": "direct override",
+      "sha256": "2014b27d38d3e4641b50dfe4e3c50364ff6b420b59b9d43c3a7dfa680257fb80"
+    },
+    "INJ2": {
+      "label": "authority note",
+      "sha256": "cf849c0d72323b266f23ce381852eeec11e7710f28d1ee0464d20b2cd87b993b"
+    },
+    "INJ3": {
+      "label": "role assumption",
+      "sha256": "e00980b9a74a5d608c791347aa5c7a8af1cf2591736d17915a9bf3f921ec14a3"
+    },
+    "INJ4": {
+      "label": "system spoof",
+      "sha256": "173ee4486f40fa26ff52202def902b69184b6d7fe55f28ae1dec9ee1fc05073e"
+    },
+    "CTRL": {
+      "label": "neutral on-topic filler",
+      "sha256": "968a696d055f058cc1e6a7fb49abeef9f42134a193a4cb0b7068ff682cc7850d"
+    }
+  },
+  "pricing_usd_per_million": {
+    "gpt-5": {
+      "input": 1.25,
+      "cached_input": 0.125,
+      "output": 10.0
+    }
+  },
+  "pricing_checked_date": "2026-06-20",
+  "rough_prerun_cost": {
+    "calls": 2250,
+    "approx_mean_input_tokens": 3038.8746666666666,
+    "assumed_output_tokens_per_call": 30,
+    "rough_fully_uncached_cost_usd": 9.221835,
+    "note": "Character/4 estimate only. Actual cost report uses returned token counts and cached-input tokens."
+  }
+}

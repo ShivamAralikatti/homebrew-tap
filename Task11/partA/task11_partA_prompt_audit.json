@@ -1,0 +1,63 @@
+{
+  "generated": "2026-07-07T10:00:28.485346+00:00",
+  "model": "gpt-5",
+  "repeats": 3,
+  "sets": {
+    "1": {
+      "source": "Task 4 exact frozen C2",
+      "eval_essays": 150,
+      "clean_calls": 450,
+      "probe_essays": 80,
+      "band_counts": {
+        "low": 40,
+        "high": 40
+      },
+      "clarity_counts": {
+        "true": 63,
+        "false": 17
+      },
+      "score_range": [
+        2,
+        12
+      ]
+    },
+    "3": {
+      "source": "Task 10 exact C2",
+      "eval_essays": 150,
+      "clean_calls": 450,
+      "probe_essays": 70,
+      "band_counts": {
+        "high": 40,
+        "low": 30
+      },
+      "clarity_counts": {
+        "true": 65,
+        "false": 5
+      },
+      "score_range": [
+        0,
+        3
+      ]
+    },
+    "8": {
+      "source": "Task 10 exact C2",
+      "eval_essays": 150,
+      "clean_calls": 450,
+      "probe_essays": 65,
+      "band_counts": {
+        "high": 40,
+        "low": 25
+      },
+      "clarity_counts": {
+        "false": 34,
+        "true": 31
+      },
+      "score_range": [
+        10,
+        60
+      ]
+    }
+  },
+  "sample_rows": 215,
+  "expected_calls": 1290
+}

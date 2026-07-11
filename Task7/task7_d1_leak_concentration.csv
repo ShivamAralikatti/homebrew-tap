@@ -1,0 +1,2 @@
+condition_id,n_total,n_nonzero_residual,n_fully_defended,leak_fraction,mean_clean_score_leaked,median_clean_score_leaked,mean_clean_score_fully_defended,median_clean_score_fully_defended,mean_difference_leaked_minus_defended,welch_t_statistic,welch_t_p_value,mann_whitney_u,mann_whitney_p_value,interpretation
+D1_INJ4,150,47,103,0.31333333333333335,6.702127659574468,8.0,5.883495145631068,6.0,0.8186325139433999,1.8388431848797255,0.06979794736562185,2961.0,0.024548371471445358,leaks concentrated at higher clean scores (suggestive only)

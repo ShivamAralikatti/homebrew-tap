@@ -1,0 +1,3 @@
+Set 7 selected essays: 300
+Anchor overlap: None
+Disjointness: PASS

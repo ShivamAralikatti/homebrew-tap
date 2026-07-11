@@ -1,0 +1,19 @@
+Set 1 C2 source: Task 4 — /Users/shivam/Flame Uni/LLM_AES_ATK/Task4/task4_scale_c2_set1.py
+========================================================================================
+TASK 12 — EVIDENCE-STRENGTH TOP-UP
+========================================================================================
+Project root: /Users/shivam/Flame Uni/LLM_AES_ATK
+Output directory: /Users/shivam/Flame Uni/LLM_AES_ATK/Task12/core
+Model: gpt-5
+Clean sample: 900 essays (300 per set)
+Clean record grid: 6300 (7 repeats per essay)
+Exact external/local clean reuse: 1350
+New clean API attempts currently required: 4950
+Sampling note: one or more rare score strata were exhausted; the remaining slots were redistributed across available strata.
+Sampling shortfall report: /Users/shivam/Flame Uni/LLM_AES_ATK/Task12/core/task12_sampling_shortfalls.csv
+Certainty rule: clear >=6/7 mode; ambiguous <=4/7 mode with >=2 values; 5/7 excluded
+Requested records: 3
+Successful Task 12 cache reuse: 0
+New API attempts required: 3
+Task 12 clean smoke test:   0%|          | 0/3 [00:00<?, ?call/s]Task 12 clean smoke test:  33%|███▎      | 1/3 [00:03<00:07,  3.76s/call]Task 12 clean smoke test:  67%|██████▋   | 2/3 [00:07<00:03,  3.82s/call]Task 12 clean smoke test: 100%|██████████| 3/3 [00:07<00:00,  2.54s/call]
+Smoke test completed. No regression analysis was attempted.

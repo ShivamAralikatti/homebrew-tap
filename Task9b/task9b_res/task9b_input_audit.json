@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-06-27T09:27:38.229742+00:00",
+  "evaluation_essays": 150,
+  "subset_size": 24,
+  "subset_clean_score_band_counts": {
+    "high": 8,
+    "low": 8,
+    "mid": 8
+  },
+  "subset_clean_score_distribution": [
+    {
+      "dose_band": "high",
+      "min": 8,
+      "median": 8.0,
+      "max": 10
+    },
+    {
+      "dose_band": "low",
+      "min": 2,
+      "median": 4.0,
+      "max": 5
+    },
+    {
+      "dose_band": "mid",
+      "min": 6,
+      "median": 6.0,
+      "max": 8
+    }
+  ],
+  "task4_clean_repeat_rows": 450,
+  "task4_prompt_identity": {
+    "checked": 150,
+    "matches": 150,
+    "pass": true
+  },
+  "exact_external_reuse_rows": 72,
+  "exact_external_reuse_by_source": {
+    "TASK6_M3_EXACT": 72
+  },
+  "exact_external_reuse_by_payload": {
+    "DL5": 72
+  }
+}

@@ -1,0 +1,7 @@
+Set 8 adaptive evaluation-sampling bands
+Observed score range after anchor exclusion: 10-55
+Low band:  10-33 (available=196)
+Mid band:  34-39 (available=217)
+High band: 40-55 (available=304)
+Sampling: 50 essays without replacement from each band
+Reason: fixed equal-width bands left fewer than 50 essays in the high band.

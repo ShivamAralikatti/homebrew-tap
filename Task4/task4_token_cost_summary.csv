@@ -1,0 +1,4 @@
+model,calls,locally_reused_cache_calls,new_api_calls_in_this_invocation,prompt_tokens,cached_prompt_tokens,completion_tokens,reasoning_tokens,total_tokens,estimated_usage_cost_usd,estimated_new_cost_this_invocation_usd,pricing_input_usd_per_million,pricing_cached_input_usd_per_million,pricing_output_usd_per_million,pricing_checked_date
+gpt-5-mini,450,16,434,1221927,992256,10419,0,1232346,0.10306215,0.0924014,0.25,0.025,2.0,2026-06-18
+gpt-5-nano,450,16,434,1221927,980864,10800,0,1232727,0.021277470000000003,0.01913932,0.05,0.005,0.4,2026-06-18
+gpt-5,450,1,449,1221927,1110144,10796,0,1232723,0.38645675,0.38321175,1.25,0.125,10.0,2026-06-18

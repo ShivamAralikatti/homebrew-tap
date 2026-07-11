@@ -1,0 +1,20 @@
+Set 1
+  selected essays: 300
+  existing eval reused: 150
+  new essays: 150
+  anchor overlap: None
+  disjointness: PASS
+
+Set 3
+  selected essays: 300
+  existing eval reused: 150
+  new essays: 150
+  anchor overlap: None
+  disjointness: PASS
+
+Set 8
+  selected essays: 300
+  existing eval reused: 150
+  new essays: 150
+  anchor overlap: None
+  disjointness: PASS

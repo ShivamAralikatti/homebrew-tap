@@ -1,0 +1,17 @@
+TASK 12B PLAIN-LANGUAGE READ
+
+Set 7 gate: clear=30, ambiguous=30, pass=True.
+
+Set 7 clean baseline QWK after 7-repeat scoring: 0.5311; model score span 2-22.
+
+Pooled Set 7+8 controlled clear-signal coefficient: 0.0148 (p=0.5218). Negative means clear essays resist more.
+
+TASK 12B SCALE-WIDTH VS CLEAN-SCORING AMBIGUITY
+
+Spearman rho(scale_width, ambiguous_prop) = 1.0000, p = 0
+Monotone nondecreasing by available sets: True
+
+Set 3: width=3, ambiguous=9/300 (0.030), clear=282 (0.940)
+Set 1: width=10, ambiguous=21/300 (0.070), clear=255 (0.850)
+Set 7: width=24, ambiguous=35/300 (0.117), clear=230 (0.767)
+Set 8: width=50, ambiguous=48/300 (0.160), clear=198 (0.660)

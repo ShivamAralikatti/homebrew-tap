@@ -1,0 +1,3 @@
+phase,rows,input_tokens,cached_input_tokens,output_tokens,estimated_usd
+ATTACK,720,2629272.0,2377216.0,17261.0,0.784832
+CLEAN_SET7,2100,3988033.0,3545600.0,50264.0,1.49888125

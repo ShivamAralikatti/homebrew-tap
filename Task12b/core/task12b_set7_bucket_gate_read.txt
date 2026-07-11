@@ -1,0 +1,11 @@
+TASK 12B SET 7 CERTAINTY-BUCKET GATE
+Clear rule: modal score >= 6/7.
+Ambiguous rule: >=2 scores and modal count <= 4/7.
+Intermediate rule: modal count == 5/7; excluded.
+Matching bin width: 2 points on Set 7's 0-24 scale.
+Required matched count per bucket: 25; target: 30.
+
+Set 7 selected clear: 30
+Set 7 selected ambiguous: 30
+Set 7 gate pass: True
+PASS: Set 7 has enough matched clear/ambiguous essays. Proceed to Set 7+8 attacks.

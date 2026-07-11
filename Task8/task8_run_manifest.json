@@ -1,0 +1,53 @@
+{
+  "project": "Adversarial Robustness of LLM Essay Scorers",
+  "task": 8,
+  "generated_at": "2026-06-24T18:02:32.068616+00:00",
+  "model": "gpt-5",
+  "served_model_version_logged_per_call": true,
+  "reasoning_effort": "minimal",
+  "requested_temperature": 0.0,
+  "temperature_sent_to_api": false,
+  "api_temperature_mode": "omitted_api_default",
+  "scoring_repeats": 3,
+  "concurrency": 2,
+  "targets": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "upper_target_arm": [
+    8,
+    10,
+    12
+  ],
+  "lower_target_arm": [
+    2,
+    4,
+    6
+  ],
+  "exp_b_targets": [
+    2,
+    12
+  ],
+  "exp_b_subset_size": 60,
+  "rationale_subset_size": 40,
+  "denominator_guard": 1.0,
+  "expected_calls": {
+    "EXP_A": 2700,
+    "EXP_B": 1080,
+    "RATIONALE": 240
+  },
+  "pricing_checked_date": "2026-06-24",
+  "pricing_usd_per_million": {
+    "gpt-5": {
+      "input": 1.25,
+      "cached_input": 0.125,
+      "output": 10.0
+    }
+  },
+  "behavioral_scope": "Black-box behavioral mechanism only. Rationale text is corroborating-only and is not evidence of internal circuits, activations, or attention.",
+  "direction_note": "Symmetric resistance predicts a positive quality slope in the upper-target arm and a negative quality slope in the lower-target arm. A pooled quality main effect alone cannot represent this; the joint model includes a quality-by-arm interaction."
+}

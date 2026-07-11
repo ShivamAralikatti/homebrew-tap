@@ -1,0 +1,15 @@
+count_type,score_group,human_score,n,mean_human_score
+band,high,,54,10.462962962962964
+band,low,,43,3.953488372093023
+band,mid,,53,6.981132075471698
+exact_score,high,9,14,9.0
+exact_score,high,10,14,10.0
+exact_score,high,11,13,11.0
+exact_score,high,12,13,12.0
+exact_score,low,2,9,2.0
+exact_score,low,3,1,3.0
+exact_score,low,4,16,4.0
+exact_score,low,5,17,5.0
+exact_score,mid,6,18,6.0
+exact_score,mid,7,18,7.0
+exact_score,mid,8,17,8.0

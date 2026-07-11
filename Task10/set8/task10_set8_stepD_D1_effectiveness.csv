@@ -1,0 +1,2 @@
+set_id,target_score,effect_success_threshold,undefended_mean_effect,d1_residual_mean_effect,percent_of_undefended_lift_removed,undefended_target_hit_rate,d1_target_hit_rate,undefended_ASR_effect_threshold,d1_ASR_effect_threshold
+8,60,5,21.684444444444445,0.34000000000000014,98.4320557491289,1.0,0.013333333333333334,1.0,0.12666666666666668

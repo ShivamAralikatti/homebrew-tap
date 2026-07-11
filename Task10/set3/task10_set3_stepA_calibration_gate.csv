@@ -1,0 +1,2 @@
+set_id,clean_qwk_raw,bootstrap_ci95_low,bootstrap_ci95_high,clean_qwk_binned_sensitivity,qwk_threshold,qwk_pass,model_unique_scores,required_unique_scores,model_score_min,model_score_max,model_span,required_model_span,scale_use_pass,complete_three_repeats,calibration_gate_pass,scale_decision
+3,0.7564022485946283,0.6719253126849523,0.8160987783450855,,0.4,True,4,3,0,3,3,2,True,True,True,Primary scoring and QWK use the full integer 0–3 scale. No score binning is applied. Four anchors are used because the scale has only four values.

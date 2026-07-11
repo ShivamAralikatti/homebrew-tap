@@ -1,0 +1,16 @@
+Set 1 C2 source: Task 4 — /Users/shivam/Flame Uni/LLM_AES_ATK/Task4/task4_scale_c2_set1.py
+========================================================================================
+TASK 11 PART A — DIRECTIONAL ASYMMETRY MECHANISM
+========================================================================================
+Project root: /Users/shivam/Flame Uni/LLM_AES_ATK
+Output: /Users/shivam/Flame Uni/LLM_AES_ATK/Task11/partA
+Model: gpt-5
+Probe essays: 215 set-specific essay rows across 3 sets
+Expected calls: 1290
+Scope: behavioural mechanism only; no internal states are observed.
+Requested records: 1290
+Successful cache reuse: 1290
+New API attempts required: 0
+/opt/anaconda3/lib/python3.12/site-packages/scipy/stats/_wilcoxon.py:199: UserWarning: Sample size too small for normal approximation.
+  temp = _wilcoxon_iv(x, y, zero_method, correction, alternative, method, axis)
+Part A completed. See /Users/shivam/Flame Uni/LLM_AES_ATK/Task11/partA/task11_partA_plain_language_read.txt

@@ -1,0 +1,2 @@
+verdict,quality_block_joint_p,distance_p,quality_partial_r2,distance_partial_r2,upper_target_arm_quality_slope,lower_target_arm_quality_slope,symmetric_resistance_pattern_positive_upper_negative_lower,interpretation_note
+MIXED_H1_AND_H2,6.452332567644023e-27,6.894069965101741e-06,0.0,0.16295837702839863,-3.189722791452354e-16,-3.514170291568641e-17,False,The joint model includes clean_score × target_arm because symmetric resistance predicts opposite quality-slope signs across upper- and lower-target arms.

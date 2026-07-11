@@ -1,0 +1,2 @@
+verdict,direction_endpoint_logit_coef,direction_p,boundary_endpoint_logit_coef,boundary_p,interpretation
+floor_ceiling_boundary_effect,0.4205417638659754,0.1040103514036583,1.7163105026506766,1.0543125064529283e-06,Endpoint mass is the share of essays near w=0 or w=1; positive coefficients indicate more all-or-nothing behavior after controlling for normalized target distance and set.

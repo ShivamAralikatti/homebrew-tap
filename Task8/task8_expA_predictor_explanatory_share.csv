@@ -1,0 +1,4 @@
+predictor_block,partial_r2,joint_p_value
+quality_clean_and_quality_by_arm,0.0,6.452332567644023e-27
+absolute_target_distance,0.16295837702839863,6.894069965101741e-06
+target_arm_and_quality_interaction,0.0,5.822173913569487e-23

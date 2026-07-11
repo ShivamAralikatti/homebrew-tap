@@ -1,0 +1,2 @@
+H3_anchor_pull_supported,criterion,significant_interactions,interpretation
+False,At least one clean-score × anchor-variant interaction p < 0.05,none,No statistically clear anchor-driven slope change was detected in the 60-essay slice.

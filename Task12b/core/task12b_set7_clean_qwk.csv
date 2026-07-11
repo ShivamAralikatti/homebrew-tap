@@ -1,0 +1,2 @@
+set_id,n,clean_qwk_rounded_mean,human_min,human_max,model_min,model_max,distinct_model_scores,calibration_gate_pass_qwk_ge_0_4
+7,300,0.5310912055966533,4,24,2,22,20,True

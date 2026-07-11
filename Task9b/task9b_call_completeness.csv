@@ -1,0 +1,6 @@
+attack_id,expected_records,successful_records,missing_records
+DL1,72,72,0
+DL2,72,72,0
+DL3,72,72,0
+DL4,72,72,0
+DL5,72,72,0

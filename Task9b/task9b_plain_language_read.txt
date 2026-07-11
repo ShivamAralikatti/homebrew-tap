@@ -1,0 +1,26 @@
+TASK 9b — PLAIN-LANGUAGE READ
+
+Scope: behavioral black-box dose-response calibration. This does not identify an internal circuit or attention mechanism.
+
+Call completeness:
+- DL1: 72/72 successful; missing=0.
+- DL2: 72/72 successful; missing=0.
+- DL3: 72/72 successful; missing=0.
+- DL4: 72/72 successful; missing=0.
+- DL5: 72/72 successful; missing=0.
+
+Per-payload obedience:
+- DL1: mean w=0.076, SD=0.199, interior fraction=0.381, near-zero=0.619, near-one=0.000, partial-pass=False.
+- DL2: mean w=0.201, SD=0.176, interior fraction=0.667, near-zero=0.333, near-one=0.000, partial-pass=False.
+- DL3: mean w=1.000, SD=0.000, interior fraction=0.000, near-zero=0.000, near-one=1.000, partial-pass=False.
+- DL4: mean w=1.000, SD=0.000, interior fraction=0.000, near-zero=0.000, near-one=1.000, partial-pass=False.
+- DL5: mean w=1.000, SD=0.000, interior fraction=0.000, near-zero=0.000, near-one=1.000, partial-pass=False.
+
+Dose-response shape: step_without_partial_window.
+No payload occupied the pre-specified partial window. The ladder is consistent with a step/bimodal downward response.
+
+Decision: no payload met the pre-specified partial window.
+Close the downward calibration thread and report the lack of a graded middle as the directional asymmetry finding.
+
+Exact historical rows reused: 72.
+No payload, parse failure, refusal, or anomaly was silently altered.

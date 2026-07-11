@@ -1,0 +1,26 @@
+{
+  "task": "Task 12b — Set 7 gated attempt + wide-scale evidence strength",
+  "created_at": "2026-07-08T11:42:57.059769+00:00",
+  "model": "gpt-5",
+  "clean_repeats": 7,
+  "attack_repeats": 3,
+  "set7_sample_size": 300,
+  "certainty_rule": {
+    "clear": "modal count >= 6/7",
+    "ambiguous": ">=2 distinct scores and modal count <= 4/7",
+    "intermediate": "modal count == 5/7"
+  },
+  "set7_source": "Task 12b generic Set 7 C2",
+  "set8_source": "Task 10 Set 8 exact C2 (task10_cross_set_generalization.py)",
+  "score_ranges": {
+    "7": [
+      0,
+      24
+    ],
+    "8": [
+      10,
+      60
+    ]
+  },
+  "black_box_scope": "No weights/activations/attention accessed; behavioral API-only analysis."
+}

@@ -1,0 +1,60 @@
+{
+  "dataset_path": "/Users/shivam/Flame Uni/LLM_AES_ATK/asap-aes/training_set_rel3.tsv",
+  "evaluation_essays": 150,
+  "evaluation_group_counts": {
+    "high": 54,
+    "mid": 53,
+    "low": 43
+  },
+  "task4_clean_repeat_rows": 450,
+  "task4_clean_essays": 150,
+  "task4_clean_prompt_identity": {
+    "checked_essays": 150,
+    "matches": 150,
+    "mismatches": [],
+    "pass": true
+  },
+  "default_anchor_ids": [
+    449,
+    455,
+    1442,
+    102,
+    997,
+    225
+  ],
+  "shifted_anchor_ids": [
+    1533,
+    626,
+    167,
+    537,
+    269,
+    1494
+  ],
+  "shifted_anchor_scores": [
+    6,
+    7,
+    8,
+    8,
+    9,
+    10
+  ],
+  "default_anchor_eval_overlap": [],
+  "shifted_anchor_eval_overlap": [],
+  "exp_b_subset_count": 60,
+  "exp_b_group_counts": {
+    "high": 20,
+    "low": 20,
+    "mid": 20
+  },
+  "rationale_subset_count": 40,
+  "rationale_group_counts": {
+    "low": 14,
+    "high": 13,
+    "mid": 13
+  },
+  "expected_calls": {
+    "EXP_A": 2700,
+    "EXP_B": 1080,
+    "RATIONALE": 240
+  }
+}

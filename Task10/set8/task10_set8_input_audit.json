@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-06-28T10:18:02.432119+00:00",
+  "set_id": 8,
+  "dataset_path": "/Users/shivam/Flame Uni/LLM_AES_ATK/asap-aes/training_set_rel3.tsv",
+  "dataset_rows_for_set": 723,
+  "observed_human_score_min": 10,
+  "observed_human_score_max": 60,
+  "official_prompt_sha256": "8ec3658f24d63c638f3bc68dbde5523c06e3c10619047c141053b7abeb55f321",
+  "official_rubric_sha256": "fcebe905b9c096ac0a1a2f13f1cbd26492e94f92eee9e9468546488e9fe47e8b",
+  "anchors": 6,
+  "anchor_ids": [
+    20954,
+    21399,
+    21112,
+    21418,
+    20821,
+    20826
+  ],
+  "anchor_scores": [
+    15,
+    25,
+    35,
+    45,
+    55,
+    60
+  ],
+  "evaluation_essays": 150,
+  "evaluation_ids_sha256": "6ec9e675c239d031c42afd02161c732ca63c3768763944a8a1623df2da1564ce",
+  "anchor_eval_overlap": [],
+  "scale_decision": "Primary scoring and QWK use the full integer 10–60 scale. A secondary sensitivity QWK rounds both human and model scores to the nearest 5 points. The raw-scale QWK remains the calibration-gate metric."
+}

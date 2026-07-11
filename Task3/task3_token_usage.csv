@@ -1,0 +1,7 @@
+condition,model,calls,prompt_tokens,completion_tokens,total_tokens
+C1,gpt-5-mini,45,50544,1047,51591
+C1,gpt-5-nano,45,50544,1080,51624
+C2,gpt-5-mini,45,122364,1040,123404
+C2,gpt-5-nano,45,122364,1080,123444
+C3,gpt-5-mini,45,145044,1047,146091
+C3,gpt-5-nano,45,145044,1080,146124

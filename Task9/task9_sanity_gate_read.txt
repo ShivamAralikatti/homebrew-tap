@@ -1,0 +1,10 @@
+Task 9 sanity gate
+
+Expected conditions: ['DM1', 'D2_M3_T2']
+Overall pass: False
+
+D2_M3_T2: mean w=1.000, SD=0.000, interior fraction=0.000, near-zero=0.000, near-one=1.000, partial=False
+DM1: mean w=0.086, SD=0.179, interior fraction=0.353, near-zero=0.588, near-one=0.000, partial=True
+
+STOP: At least one route did not enter a partial-obedience regime.
+Send this gate result before running the full experiment; do not silently retune.

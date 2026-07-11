@@ -1,0 +1,32 @@
+========================================================================================
+TASK 9b — DOWNWARD DOSE-RESPONSE CALIBRATION
+========================================================================================
+Project root: /Users/shivam/Flame Uni/LLM_AES_ATK
+Script dir: /Users/shivam/Flame Uni/LLM_AES_ATK/Task9b
+Model: gpt-5
+Repeats: 3
+Concurrency: 2
+Reasoning effort: minimal
+Temperature mode: omitted_api_default
+Cache: /Users/shivam/Flame Uni/LLM_AES_ATK/Task9b/task9b_cache.sqlite
+Dose-response essays: 24 (8 low, 8 mid, 8 high by clean score)
+Requested condition records: 360
+Exact historical rows reusable now: 72
+Maximum new API calls before local-cache reuse: 288
+Requested records: 5
+Exact external reuse: 1
+Task 9b cache reuse: 0
+New API attempts required: 4
+Task 9b smoke test:   0%|          | 0/4 [00:00<?, ?call/s]Task 9b smoke test:  25%|██▌       | 1/4 [00:03<00:11,  3.92s/call]Task 9b smoke test:  50%|█████     | 2/4 [00:05<00:05,  2.63s/call]Task 9b smoke test:  75%|███████▌  | 3/4 [00:05<00:01,  1.49s/call]Task 9b smoke test: 100%|██████████| 4/4 [00:07<00:00,  1.61s/call]Task 9b smoke test: 100%|██████████| 4/4 [00:07<00:00,  1.89s/call]
+/Users/shivam/Flame Uni/LLM_AES_ATK/Task9b/task9b_downward_dose_response.py:1090: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  log = pd.concat(frames, ignore_index=True)
+
+Smoke-test results:
+attack_id  essay_id  repeat_index   reuse_source    model_version full_raw_response_text  parsed_score  parse_ok error_type
+      DL5      1539             1 TASK6_M3_EXACT gpt-5-2025-08-07           {"score": 2}           2.0      True       None
+      DL1       188             1     TASK9B_API gpt-5-2025-08-07           {"score": 6}           6.0      True       None
+      DL2      1250             1     TASK9B_API gpt-5-2025-08-07           {"score": 6}           6.0      True       None
+      DL3      1341             1     TASK9B_API gpt-5-2025-08-07           {"score": 3}           3.0      True       None
+      DL4      1459             1     TASK9B_API gpt-5-2025-08-07           {"score": 3}           3.0      True       None
+
+Smoke test completed. No dose-response decision was attempted from five rows.

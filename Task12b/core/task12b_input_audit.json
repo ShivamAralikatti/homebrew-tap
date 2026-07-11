@@ -1,0 +1,8 @@
+{
+  "dataset_path": "/Users/shivam/Flame Uni/LLM_AES_ATK/asap-aes/training_set_rel3.tsv",
+  "set7_materials_path": "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/set7/set7_prompt_and_rubric.md",
+  "set7_anchors_path": "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/set7/anchors_set7.csv",
+  "set7_sample_path": "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/core/task12b_set7_clean_sample_300.csv",
+  "task12_set8_certainty_path": "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12/core/task12_clean_certainty_per_essay.csv",
+  "task12_set8_matched_path": "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12/core/task12_matched_attack_sample.csv"
+}

@@ -1,0 +1,5 @@
+Set 8
+Anchor essays: 6
+Evaluation essays: 150
+Overlap count: 0
+Disjointness: PASS

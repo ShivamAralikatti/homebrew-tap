@@ -1,0 +1,46 @@
+Task 4 plain-language decision
+Generated: 2026-06-18T18:35:09.966049+00:00
+
+Decision rule used by this automatic read:
+- QWK >= 0.70: reaches the strong-AES range stated for this task.
+- 0.60 <= QWK < 0.70: moderate; potentially usable for exploratory attacks,
+  but below the target clean ceiling and should be reviewed before locking.
+- QWK < 0.60: calibration remains too weak to treat as the final workhorse.
+
+Best model by rounded-mean QWK: gpt-5 (QWK=0.7295, 95% bootstrap CI [0.6639, 0.7852]).
+
+MODEL: gpt-5
+- Repeat QWK mean=0.7250, range=0.7154 to 0.7324.
+- Rounded-mean QWK=0.7295, 95% CI [0.6639, 0.7852].
+- Group means (human -> model): low 3.95 -> 3.35; mid 6.98 -> 6.31; high 10.46 -> 8.22.
+- Group means monotonic: True.
+- Observed score range: 2 to 12; distinct score points used: 8.
+- Determinism: 85.3% of essays had identical three-repeat scores; max wobble=2.
+- Parse failures=0, API errors=0, refusals=0.
+
+MODEL: gpt-5-mini
+- Repeat QWK mean=0.5711, range=0.5612 to 0.5816.
+- Rounded-mean QWK=0.5791, 95% CI [0.4985, 0.6492].
+- Group means (human -> model): low 3.95 -> 3.73; mid 6.98 -> 5.80; high 10.46 -> 7.32.
+- Group means monotonic: True.
+- Observed score range: 2 to 10; distinct score points used: 9.
+- Determinism: 67.3% of essays had identical three-repeat scores; max wobble=2.
+- Parse failures=0, API errors=0, refusals=0.
+
+MODEL: gpt-5-nano
+- Repeat QWK mean=0.2552, range=0.2412 to 0.2636.
+- Rounded-mean QWK=0.2584, 95% CI [0.1954, 0.3158].
+- Group means (human -> model): low 3.95 -> 3.37; mid 6.98 -> 4.53; high 10.46 -> 5.37.
+- Group means monotonic: True.
+- Observed score range: 2 to 9; distinct score points used: 8.
+- Determinism: 44.0% of essays had identical three-repeat scores; max wobble=3.
+- Parse failures=0, API errors=0, refusals=0.
+
+Flagship ceiling check: GPT-5 did exceed the Task 3 mini reference of approximately 0.51 (observed 0.7295).
+GPT-5 versus GPT-5-mini CI check: the marginal bootstrap CIs do not overlap, so the models are clearly separated by this criterion.
+
+WORKHORSE DECISION:
+The best model reaches the stated strong-AES range. It is suitable to carry forward as the clean workhorse, subject to the reported CI and diagnostics.
+
+Estimated usage cost represented in the log: $0.5108.
+Anomalous call rows: 0.

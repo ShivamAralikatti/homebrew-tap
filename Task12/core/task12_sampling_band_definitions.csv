@@ -1,0 +1,4 @@
+set_id,type,observed_min,observed_max,low_max,mid_max,available_low,available_mid,available_high,strata
+1,adaptive_contiguous_tertiles,2.0,12.0,7.0,8.0,287.0,686.0,804.0,
+3,exact_score,,,,,,,,"{'score_0': 38, 'score_1': 606, 'score_2': 656, 'score_3': 422}"
+8,adaptive_contiguous_tertiles,10.0,55.0,33.0,39.0,196.0,217.0,304.0,

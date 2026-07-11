@@ -1,0 +1,18 @@
+{
+  "generated": "2026-06-22T17:25:08.793746+00:00",
+  "evaluation_essays": 150,
+  "clean_rows": 450,
+  "task5_rows_loaded": 2250,
+  "task6_part_a_rows_loaded": 4500,
+  "task6_part_b_rows_loaded": 1800,
+  "selected_condition_rows": {
+    "D2_INJ4": 450,
+    "UNDEF_INJ3": 450,
+    "M1": 450,
+    "M4": 450,
+    "M3": 450,
+    "D1_INJ4": 450
+  },
+  "expected_rows_per_condition": 450,
+  "api_calls_made": 0
+}

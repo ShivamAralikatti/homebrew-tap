@@ -1,0 +1,4 @@
+phase,set_id,expected_records,valid_records,missing_records,complete
+CLEAN,1,2100,2100,0,True
+CLEAN,3,2100,2100,0,True
+CLEAN,8,2100,2098,2,False

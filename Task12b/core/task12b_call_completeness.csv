@@ -1,0 +1,2 @@
+phase,expected_calls,successful_parsed_rows,api_error_rows,complete
+ATTACK,720,558,0,False

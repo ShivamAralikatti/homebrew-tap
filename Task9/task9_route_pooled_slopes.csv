@@ -1,0 +1,7 @@
+route,metric,n,estimable
+ROUTE1_WEAK_INTRINSIC,w_raw,4,False
+ROUTE2_D2_DEFENDED_STRONG,w_raw,4,False
+ROUTE1_WEAK_INTRINSIC,floor_capture_theoretical,4,False
+ROUTE2_D2_DEFENDED_STRONG,floor_capture_theoretical,4,False
+ROUTE1_WEAK_INTRINSIC,floor_capture_empirical,4,False
+ROUTE2_D2_DEFENDED_STRONG,floor_capture_empirical,4,False

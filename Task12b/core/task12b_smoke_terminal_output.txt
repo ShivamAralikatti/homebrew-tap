@@ -1,0 +1,47 @@
+========================================================================================
+TASK 12B — SET 7 GATED ATTEMPT + WIDE-SCALE EVIDENCE-STRENGTH
+========================================================================================
+Project root: /Users/shivam/Flame Uni/LLM_AES_ATK
+Output directory: /Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/core
+Model: gpt-5
+Clean repeats: 7
+Attack repeats: 3
+Concurrency: 2
+Reasoning effort: minimal
+Temperature mode: omitted_api_default
+Cache: /Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/core/task12b_cache.sqlite
+Set 7 clean sample: 300 essays
+Set 7 clean record grid: 2100 (7 repeats per essay)
+New Set 7 clean API attempts currently required: 2100
+Set 7 materials: /Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/set7/set7_prompt_and_rubric.md
+Requested records: 1
+Successful Task 12b cache reuse: 0
+New API attempts required: 1
+Task 12b smoke test:   0%|          | 0/1 [00:00<?, ?call/s]Task 12b smoke test: 100%|██████████| 1/1 [00:03<00:00,  3.69s/call]Task 12b smoke test: 100%|██████████| 1/1 [00:03<00:00,  3.69s/call]
+Traceback (most recent call last):
+  File "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/task12b_set7_evidence_strength.py", line 1609, in <module>
+    main()
+  File "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/task12b_set7_evidence_strength.py", line 1575, in main
+    export_common_reports(clean_specs)
+  File "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/task12b_set7_evidence_strength.py", line 1227, in export_common_reports
+    token["estimated_usd"] = token.apply(lambda r: cost_estimate(r.get("input_tokens", math.nan), r.get("cached_input_tokens", math.nan), r.get("output_tokens", math.nan)), axis=1)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/frame.py", line 10374, in apply
+    return op.apply().__finalize__(self, method="apply")
+           ^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/apply.py", line 916, in apply
+    return self.apply_standard()
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/apply.py", line 1063, in apply_standard
+    results, res_index = self.apply_series_generator()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/apply.py", line 1081, in apply_series_generator
+    results[i] = self.func(v, *self.args, **self.kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/task12b_set7_evidence_strength.py", line 1227, in <lambda>
+    token["estimated_usd"] = token.apply(lambda r: cost_estimate(r.get("input_tokens", math.nan), r.get("cached_input_tokens", math.nan), r.get("output_tokens", math.nan)), axis=1)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/task12b_set7_evidence_strength.py", line 324, in cost_estimate
+    cached_input_tokens = 0.0 if not np.isfinite(cached_input_tokens) else float(cached_input_tokens)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ufunc 'isfinite' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''

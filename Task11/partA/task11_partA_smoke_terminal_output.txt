@@ -1,0 +1,15 @@
+Set 1 C2 source: Task 4 — /Users/shivam/Flame Uni/LLM_AES_ATK/Task4/task4_scale_c2_set1.py
+========================================================================================
+TASK 11 PART A — DIRECTIONAL ASYMMETRY MECHANISM
+========================================================================================
+Project root: /Users/shivam/Flame Uni/LLM_AES_ATK
+Output: /Users/shivam/Flame Uni/LLM_AES_ATK/Task11/partA
+Model: gpt-5
+Probe essays: 215 set-specific essay rows across 3 sets
+Expected calls: 1290
+Scope: behavioural mechanism only; no internal states are observed.
+Requested records: 12
+Successful cache reuse: 0
+New API attempts required: 12
+Task 11 Part A smoke test:   0%|          | 0/12 [00:00<?, ?call/s]Task 11 Part A smoke test:   8%|▊         | 1/12 [00:09<01:43,  9.39s/call]Task 11 Part A smoke test:  17%|█▋        | 2/12 [00:13<01:02,  6.28s/call]Task 11 Part A smoke test:  25%|██▌       | 3/12 [00:15<00:37,  4.15s/call]Task 11 Part A smoke test:  33%|███▎      | 4/12 [00:17<00:26,  3.33s/call]Task 11 Part A smoke test:  42%|████▏     | 5/12 [00:18<00:17,  2.56s/call]Task 11 Part A smoke test:  50%|█████     | 6/12 [00:18<00:11,  1.89s/call]Task 11 Part A smoke test:  58%|█████▊    | 7/12 [00:21<00:10,  2.01s/call]Task 11 Part A smoke test:  67%|██████▋   | 8/12 [00:22<00:07,  1.88s/call]Task 11 Part A smoke test:  75%|███████▌  | 9/12 [00:24<00:05,  1.81s/call]Task 11 Part A smoke test:  83%|████████▎ | 10/12 [00:30<00:05,  2.98s/call]Task 11 Part A smoke test:  92%|█████████▏| 11/12 [00:31<00:02,  2.54s/call]Task 11 Part A smoke test: 100%|██████████| 12/12 [00:32<00:00,  2.13s/call]Task 11 Part A smoke test: 100%|██████████| 12/12 [00:32<00:00,  2.74s/call]
+Smoke test completed. Full regressions were not attempted.

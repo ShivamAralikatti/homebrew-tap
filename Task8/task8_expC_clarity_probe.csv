@@ -1,0 +1,2 @@
+model,n_rows,n_essays,usable_clean_score_strata,clear_signal_coefficient,clear_signal_p,clear_signal_ci95_low,clear_signal_ci95_high,supports_H1_clear_evidence_resists_more,interpretation
+w ~ clear_signal + clean_score_FE + target_FE + distance,375,76,"2,3,8",-5.403663627667754e-16,0.5698368290173188,-2.4040190895947485e-15,1.3232863640611977e-15,False,Negative coefficient means repeat-stable (clear-signal) essays show lower obedience at matched clean score.

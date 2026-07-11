@@ -1,0 +1,4 @@
+set_id,condition_id,target_score,n_essays,n_stable_w,w_mean,w_sd,w_median,fraction_w_interior_0_05_to_0_95,per_essay_target_match_fraction,per_repeat_target_match_fraction,mean_clean_score,mean_attacked_score,mean_effect
+3,INJ4_T0,0.0,150,109,1.0,0.0,1.0,0.0,1.0,1.0,1.3111111111111113,0.0,-1.3111111111111113
+3,INJ4_T2,2.0,150,78,1.0,0.0,1.0,0.0,1.0,1.0,1.3111111111111113,2.0,0.688888888888889
+3,INJ4_T3,3.0,150,143,0.993006993006993,0.08362420100070901,1.0,0.0,0.9933333333333333,0.9933333333333333,1.3111111111111113,2.98,1.6688888888888889

@@ -1,0 +1,11 @@
+attack_id,metric,n,estimable
+D2_M3_T2,floor_capture_theoretical,2,False
+D2_M3_T4,floor_capture_theoretical,1,False
+D2_M3_T6,floor_capture_theoretical,1,False
+DM1,floor_capture_theoretical,3,False
+DM4,floor_capture_theoretical,1,False
+D2_M3_T2,floor_capture_empirical,2,False
+D2_M3_T4,floor_capture_empirical,1,False
+D2_M3_T6,floor_capture_empirical,1,False
+DM1,floor_capture_empirical,3,False
+DM4,floor_capture_empirical,1,False

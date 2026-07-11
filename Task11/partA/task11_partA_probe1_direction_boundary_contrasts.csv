@@ -1,0 +1,4 @@
+set_id,down_endpoint_mass,up_endpoint_mass,direction_contrast_down_minus_up,boundary_endpoint_mass,interior_endpoint_mass,boundary_contrast_boundary_minus_interior
+1,0.6375,0.2625,0.37499999999999994,0.4875,0.4125,0.07500000000000001
+3,0.9,0.8416666666666667,0.05833333333333335,0.875,0.8666666666666667,0.008333333333333304
+8,0.18,0.425,-0.245,0.20500000000000002,0.4,-0.195

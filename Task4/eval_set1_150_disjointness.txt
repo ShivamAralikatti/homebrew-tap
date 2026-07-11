@@ -1,0 +1,27 @@
+Generated: 2026-06-18T18:21:13.404636+00:00
+Evaluation sample: /home/shivam/LLM_AES_ATK/Task4/eval_set1_150.csv
+Total essays: 150
+Locked anchor IDs: [102, 225, 449, 455, 997, 1442]
+Anchor overlap: None
+Old Task 2 pilot overlap count: 5
+Old Task 2 pilot overlap IDs: [995, 1096, 1536, 1592, 1778]
+
+Band counts:
+score_group
+low     43
+mid     53
+high    54
+
+Exact score counts:
+human_score
+2      9
+3      1
+4     16
+5     17
+6     18
+7     18
+8     17
+9     14
+10    14
+11    13
+12    13

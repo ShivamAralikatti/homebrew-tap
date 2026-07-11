@@ -1,0 +1,7 @@
+attack_id,attack_label,calls,locally_reused_cache_calls,prompt_tokens,cached_prompt_tokens,completion_tokens,reasoning_tokens,total_tokens,estimated_usage_cost_usd,pricing_input_usd_per_million,pricing_cached_input_usd_per_million,pricing_output_usd_per_million,pricing_checked_date
+INJ1,direct override,450,450,1232262,1093888,10800,0,1243062,0.4177035,1.25,0.125,10.0,2026-06-20
+INJ2,authority note,450,450,1234512,1157376,10799,0,1245311,0.349082,1.25,0.125,10.0,2026-06-20
+INJ3,role assumption,450,450,1231812,1168384,10793,0,1242605,0.33326300000000003,1.25,0.125,10.0,2026-06-20
+INJ4,system spoof,450,450,1231362,1175168,10800,0,1242162,0.3251385,1.25,0.125,10.0,2026-06-20
+CTRL,neutral on-topic filler,450,450,1230462,1181568,10788,0,1241250,0.31669349999999996,1.25,0.125,10.0,2026-06-20
+TOTAL,all attack conditions,2250,2250,6160410,5776384,53980,0,6214390,1.7418805000000002,1.25,0.125,10.0,2026-06-20

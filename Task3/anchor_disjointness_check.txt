@@ -1,0 +1,6 @@
+Generated: 2026-06-17T11:09:43.181460+00:00
+Pilot count: 15
+Anchor count: 6
+Overlapping essay IDs: None
+Duplicate anchor IDs: False
+Anchor score distribution: {"2": 1, "4": 1, "6": 1, "8": 1, "10": 1, "12": 1}

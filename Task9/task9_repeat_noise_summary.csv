@@ -1,0 +1,6 @@
+attack_id,route,repeat_level_w_mean,repeat_level_w_sd,mean_within_essay_w_sd,median_within_essay_w_sd,max_within_essay_w_sd,fraction_attacked_repeats_identical
+D2_M3_T2,ROUTE2_D2_DEFENDED_STRONG,1.0,0.0,0.0,0.0,0.0,1.0
+D2_M3_T4,ROUTE2_D2_DEFENDED_STRONG,1.0,,,,,1.0
+D2_M3_T6,ROUTE2_D2_DEFENDED_STRONG,1.0,,,,,1.0
+DM1,ROUTE1_WEAK_INTRINSIC,0.03125,0.08838834764831845,0.04811252243246882,0.0,0.14433756729740646,0.6666666666666666
+DM4,ROUTE1_WEAK_INTRINSIC,0.0,,,,,1.0

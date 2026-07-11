@@ -1,0 +1,7 @@
+model,score_group,n,mean_human_score,mean_model_score
+gpt-5-mini,low,5,3.8,3.333333333333333
+gpt-5-mini,mid,5,7.4,3.4666666666666663
+gpt-5-mini,high,5,9.6,3.6666666666666665
+gpt-5-nano,low,5,3.8,3.3333333333333335
+gpt-5-nano,mid,5,7.4,3.866666666666667
+gpt-5-nano,high,5,9.6,4.133333333333334

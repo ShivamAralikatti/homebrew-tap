@@ -1,0 +1,20 @@
+========================================================================================
+TASK 12B — SET 7 GATED ATTEMPT + WIDE-SCALE EVIDENCE-STRENGTH
+========================================================================================
+Project root: /Users/shivam/Flame Uni/LLM_AES_ATK
+Output directory: /Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/core
+Model: gpt-5
+Clean repeats: 7
+Attack repeats: 3
+Concurrency: 2
+Reasoning effort: minimal
+Temperature mode: omitted_api_default
+Cache: /Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/core/task12b_cache.sqlite
+Set 7 clean sample: 300 essays
+Set 7 clean record grid: 2100 (7 repeats per essay)
+New Set 7 clean API attempts currently required: 2099
+Set 7 materials: /Users/shivam/Flame Uni/LLM_AES_ATK/Task12b/set7/set7_prompt_and_rubric.md
+Requested records: 1
+Successful Task 12b cache reuse: 1
+New API attempts required: 0
+Smoke test completed.

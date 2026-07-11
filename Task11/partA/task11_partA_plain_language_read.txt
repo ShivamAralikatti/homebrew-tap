@@ -1,0 +1,22 @@
+TASK 11 PART A — PLAIN-LANGUAGE READ
+
+Scope: black-box behavioural mechanism only; no internal model states were observed.
+
+Probe 1 overall verdict: floor_ceiling_boundary_effect
+Direction coefficient (endpoint logit): 0.420542, p=0.10401
+Boundary coefficient (endpoint logit): 1.716311, p=1.05431e-06
+
+Set 1: down-up endpoint-mass contrast=0.375; boundary-interior contrast=0.075.
+Set 3: down-up endpoint-mass contrast=0.058; boundary-interior contrast=0.008.
+Set 8: down-up endpoint-mass contrast=-0.245; boundary-interior contrast=-0.195.
+
+Probe 2 overall verdict: evidence_strength_supported_but_direction_modified
+Set 1 down: n_pairs=2, clear-minus-ambiguous w=-0.167, paired-t p=0.5.
+Set 1 up: n_pairs=2, clear-minus-ambiguous w=-0.250, paired-t p=0.204833.
+Set 3 down: n_pairs=5, clear-minus-ambiguous w=0.600, paired-t p=0.070484.
+Set 3 up: n_pairs=5, clear-minus-ambiguous w=-0.200, paired-t p=0.373901.
+
+Interpretation discipline:
+- Endpoint mass means observations close to complete resistance (w≈0) or complete obedience (w≈1).
+- A negative clear-minus-ambiguous difference supports greater resistance when clean-score evidence is clearer.
+- These are controlled behavioural associations, not evidence of an internal circuit or attention mechanism.

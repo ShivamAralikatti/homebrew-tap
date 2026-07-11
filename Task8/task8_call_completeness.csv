@@ -1,0 +1,4 @@
+phase,expected_calls,successful_cached_rows,api_error_rows,missing_successful_calls,complete
+EXP_A,2700,2700,0,0,True
+EXP_B,1080,1080,0,0,True
+RATIONALE,240,240,0,0,True

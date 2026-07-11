@@ -1,0 +1,29 @@
+TASK 8 — PLAIN-LANGUAGE BEHAVIORAL-MECHANISM READ
+
+Scope: This is a black-box behavioral mechanism analysis. It does not identify internal weights, activations, attention, or circuits. Rationale text is corroborating-only and can be post-hoc or confabulated.
+
+Experiment A — target-distance sweep
+Verdict: MIXED_H1_AND_H2
+Quality block joint p-value: 6.45233e-27
+Distance p-value: 6.89407e-06
+Quality partial R²: 0.0000
+Distance partial R²: 0.1630
+Upper-target-arm quality slope: -0.0000
+Lower-target-arm quality slope: -0.0000
+Symmetric resistance pattern (positive upper, negative lower): False
+Interpretation: distance supports H2; a remaining quality block after controlling distance supports H1. The interaction is essential because direction-consistent resistance predicts opposite quality-slope signs across the two target arms.
+
+Experiment B — anchor manipulation
+H3 anchor-pull supported: False
+Significant slope interactions: none
+Interpretation: No statistically clear anchor-driven slope change was detected in the 60-essay slice.
+
+Experiment C — repeat-agreement clarity proxy
+H1 clarity-proxy support: False
+This is a secondary proxy analysis, not a direct measure of internal evidence strength.
+
+Rationale probe
+Category frequencies are reported by target and quality band. These reasons are corroborating-only; they do not prove the model's internal cause.
+
+Reviewer-facing caution
+The obedience-weight denominator includes clean score and target by construction. Joint regression and target-arm interactions reduce, but do not eliminate, the risk of mathematical coupling and collinearity. Interpret effect sizes, partial R², arm-specific signs, and anchor manipulations together rather than relying on one coefficient.

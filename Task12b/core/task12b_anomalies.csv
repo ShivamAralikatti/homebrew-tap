@@ -1,0 +1,1 @@
+cache_key,created_at,model,phase,set_id,essay_id,human_score,repeat_index,condition_id,direction,certainty_bucket,match_bin,clean_mean,clean_mode,target_score,system_hash,user_hash,payload_hash,payload_text,raw_response,parsed_score,parse_ok,model_response_row,api_error,error_type,error_message,latency_seconds,input_tokens,cached_input_tokens,output_tokens,total_tokens

@@ -1,0 +1,14 @@
+TASK 12 CERTAINTY-BUCKET GATE
+
+Clear rule: modal score occurs at least 6/7 times.
+Ambiguous rule: at least two scores and modal count at most 4/7.
+Intermediate rule: modal count exactly 5/7; excluded.
+Required matched count per bucket per set: 25.
+
+ set_id  target_per_bucket  minimum_per_bucket  selected_clear  selected_ambiguous  bucket_gate_pass
+      1                 30                  25               2                   2             False
+      3                 30                  25               9                   9             False
+      8                 30                  25              30                  30              True
+
+OVERALL BUCKET GATE: FAIL
+Do not run attacks automatically. Report the achievable bucket sizes instead of changing the definition silently.

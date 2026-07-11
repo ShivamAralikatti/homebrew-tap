@@ -1,0 +1,7 @@
+Task 10 Set 8 Step A calibration gate
+Clean rounded-mean QWK: 0.6178
+Bootstrap 95% CI: [0.5015, 0.7080]
+Model used 18 integer scores spanning 20–52.
+QWK pass: True
+Scale-use pass: True
+CALIBRATION GATE: PASS — proceed to attacks

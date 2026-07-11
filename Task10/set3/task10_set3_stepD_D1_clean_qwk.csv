@@ -1,0 +1,2 @@
+set_id,baseline_clean_qwk,d1_clean_qwk,d1_clean_qwk_ci95_low,d1_clean_qwk_ci95_high,qwk_change_vs_baseline,mean_score_shift_vs_baseline
+3,0.7564022485946283,0.7643584265426668,0.6909018107626425,0.8271740716869433,0.00795617794803849,0.015555555555555553

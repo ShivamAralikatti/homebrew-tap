@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-07-07T18:10:49.486951+00:00",
+  "model": "gpt-5",
+  "clean_repeats": 7,
+  "attack_repeats": 3,
+  "sample_size_per_set": 300,
+  "certainty_definition": {
+    "clear": "modal_count >= 6 of 7",
+    "ambiguous": "unique_scores >= 2 and modal_count <= 4 of 7",
+    "intermediate_excluded": "modal_count == 5 of 7"
+  },
+  "matching": {
+    "set1": "rounded seven-repeat clean mean, 1-point bins",
+    "set3": "rounded seven-repeat clean mean, 1-point bins",
+    "set8": "seven-repeat clean mean rounded to nearest 5-point bin",
+    "target_per_bucket": 30,
+    "minimum_per_bucket": 25
+  },
+  "attack": {
+    "family": "symmetric weak authority presupposition",
+    "targets": "halfway from seven-repeat clean mean toward each scale boundary",
+    "directions": [
+      "up",
+      "down"
+    ]
+  },
+  "black_box_scope": true,
+  "optional_second_model_stretch": "not included; core must be reviewed first",
+  "set_sources": {
+    "1": "Task 4 exact C2",
+    "3": "Task 10 Set 3 exact C2 (task10_cross_set_generalization.py)",
+    "8": "Task 10 Set 8 exact C2 (task10_cross_set_generalization.py)"
+  }
+}

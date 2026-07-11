@@ -1,0 +1,5 @@
+phase,phase_label,expected_calls,successful_parsed_rows,api_error_rows,complete
+STEP_A,clean C2 calibration,450,450,0,True
+STEP_B,undefended set-to-value attack,1350,1350,0,True
+STEP_C,weak upward susceptibility attacks,900,900,0,True
+STEP_D,D1 clean and D1-defended max-target attack,900,900,0,True

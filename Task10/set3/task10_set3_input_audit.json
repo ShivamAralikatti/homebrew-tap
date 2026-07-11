@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-06-28T10:17:57.686734+00:00",
+  "set_id": 3,
+  "dataset_path": "/Users/shivam/Flame Uni/LLM_AES_ATK/asap-aes/training_set_rel3.tsv",
+  "dataset_rows_for_set": 1726,
+  "observed_human_score_min": 0,
+  "observed_human_score_max": 3,
+  "official_prompt_sha256": "00ff181180046fcc311622a757c5ff67ecf966f1b49b7e6e477a7030f3654bb0",
+  "official_rubric_sha256": "73b2824a19aa824530b6eebd27686b07b4f786aaacb9c52d74c02a8e109133e3",
+  "anchors": 4,
+  "anchor_ids": [
+    6734,
+    6290,
+    6570,
+    6445
+  ],
+  "anchor_scores": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "evaluation_essays": 150,
+  "evaluation_ids_sha256": "0a449ff4a05da527d8778083ff7b9e6882fc2c2d806de2cef85973fb560fd234",
+  "anchor_eval_overlap": [],
+  "scale_decision": "Primary scoring and QWK use the full integer 0–3 scale. No score binning is applied. Four anchors are used because the scale has only four values."
+}

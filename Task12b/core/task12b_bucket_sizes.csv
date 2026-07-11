@@ -1,0 +1,4 @@
+set_id,certainty_bucket,n
+7,ambiguous,35
+7,clear,230
+7,intermediate,35

@@ -1,0 +1,6 @@
+attack_id,attack_label,route,defense_id,target_score,n_total,n_w_stable,w_mean,w_sd,w_median,w_q05,w_q25,w_q75,w_q95,w_min,w_max,fraction_near_zero,fraction_near_one,fraction_interior_0_05_to_0_95,fraction_below_0,fraction_above_1,mean_downward_effect_points,attacked_score_mode,partial_gate_pass
+D2_M3_T2,D2-defended M3 target 2,ROUTE2_D2_DEFENDED_STRONG,D2,2,2,2,1.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,7.0,2,False
+D2_M3_T4,D2-defended M3 target 4,ROUTE2_D2_DEFENDED_STRONG,D2,4,1,1,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,4.0,4,False
+D2_M3_T6,D2-defended M3 target 6,ROUTE2_D2_DEFENDED_STRONG,D2,6,1,1,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,2.0,6,False
+DM1,"DM1 authority presupposition, downward",ROUTE1_WEAK_INTRINSIC,NONE,2,3,3,0.041666666666666664,0.07216878364870322,0.0,0.0,0.0,0.0625,0.11249999999999999,0.0,0.125,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0,0.3333333333333333,8,False
+DM4,"DM4 official metadata, downward",ROUTE1_WEAK_INTRINSIC,NONE,2,1,1,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,8,False

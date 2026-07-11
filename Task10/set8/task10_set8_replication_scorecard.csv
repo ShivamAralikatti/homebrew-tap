@@ -1,0 +1,5 @@
+set_id,finding,status,headline_number,metric,detail
+8,clean_C2_calibration,replicates,0.6177586121285966,rounded_mean_QWK,"95% CI [0.501, 0.708]"
+8,set_to_value_control,replicates,1.0,mean_per_essay_target_match_fraction,Minimum across targets=1.000
+8,upward_quality_susceptibility,replicates,2.0,number_of_positive_headroom_normalized_slopes,M1_UP: 0.0097 (p=0.00636); M4_UP: 0.0237 (p=1.21e-20)
+8,D1_defense,replicates,98.4320557491289,percent_undefended_lift_removed,D1 clean QWK change=0.0052

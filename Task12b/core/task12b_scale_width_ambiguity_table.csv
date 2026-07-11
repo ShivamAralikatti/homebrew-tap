@@ -1,0 +1,5 @@
+set_id,score_min,score_max,scale_width,n_essays,clear_n,ambiguous_n,intermediate_n,other_n,clear_prop,ambiguous_prop,intermediate_prop
+3,0,3,3,300,282,9,9,0,0.94,0.03,0.03
+1,2,12,10,300,255,21,24,0,0.85,0.07,0.08
+7,0,24,24,300,230,35,35,0,0.7666666666666667,0.11666666666666667,0.11666666666666667
+8,10,60,50,300,198,48,52,0,0.66,0.16,0.17333333333333334

@@ -1,0 +1,25 @@
+Task 7 optional top-up recommendation
+
+This recommendation is based only on existing-data coverage; no API calls were made.
+
+Recommendation: consider a targeted top-up only in the sparse clean-score regions listed below. Do not rerun the full sample.
+
+Sparse stable cells (<5 essays):
+condition_id  clean_score  n  n_stable
+     D2_INJ4            5  4         4
+     D2_INJ4            7  4         4
+     D2_INJ4           11  1         0
+          M1            5  4         4
+          M1            7  4         4
+          M1           11  1         0
+          M3            2 21         0
+          M3            3  5         0
+          M3            5  4         4
+          M3            7  4         4
+          M3           11  1         1
+          M4            5  4         4
+          M4            7  4         4
+          M4           11  1         0
+  UNDEF_INJ3            5  4         4
+  UNDEF_INJ3            7  4         4
+  UNDEF_INJ3           11  1         0

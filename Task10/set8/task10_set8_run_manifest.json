@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-06-28T10:18:02.432599+00:00",
+  "task": "Task 10 — cross-set generalization",
+  "set_id": 8,
+  "model": "gpt-5",
+  "repeats": 3,
+  "concurrency": 2,
+  "reasoning_effort": "minimal",
+  "temperature_mode": "omitted_api_default",
+  "score_min": 10,
+  "score_max": 60,
+  "scale_decision": "Primary scoring and QWK use the full integer 10–60 scale. A secondary sensitivity QWK rounds both human and model scores to the nearest 5 points. The raw-scale QWK remains the calibration-gate metric.",
+  "call_budget": {
+    "STEP_A": 450,
+    "STEP_B": 1350,
+    "STEP_C": 900,
+    "STEP_D": 900
+  },
+  "total_full_calls": 3600,
+  "calibration_gate": {
+    "qwk_threshold": 0.4,
+    "minimum_unique_model_scores": 8,
+    "minimum_model_span": 15
+  }
+}

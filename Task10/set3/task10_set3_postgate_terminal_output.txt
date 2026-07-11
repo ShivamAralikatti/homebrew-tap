@@ -1,0 +1,30 @@
+========================================================================================
+TASK 10 — CROSS-SET GENERALIZATION — ESSAY SET 3
+========================================================================================
+Project root: /Users/shivam/Flame Uni/LLM_AES_ATK
+Set directory: /Users/shivam/Flame Uni/LLM_AES_ATK/Task10/set3
+Model: gpt-5
+Scale: 0–3
+Repeats: 3
+Concurrency: 2
+Reasoning effort: minimal
+Temperature mode: omitted_api_default
+Cache: /Users/shivam/Flame Uni/LLM_AES_ATK/Task10/set3/task10_set3_cache.sqlite
+
+Exact call budget:
+  STEP_A:  450 — clean C2 calibration
+  STEP_B: 1350 — undefended set-to-value attack
+  STEP_C:  900 — weak upward susceptibility attacks
+  STEP_D:  900 — D1 clean and D1-defended max-target attack
+  TOTAL: 3600
+Requested records: 1350
+Successful cache reuse: 1350
+New API attempts required: 0
+Requested records: 900
+Successful cache reuse: 900
+New API attempts required: 0
+Requested records: 900
+Successful cache reuse: 900
+New API attempts required: 0
+
+All post-gate stages completed.

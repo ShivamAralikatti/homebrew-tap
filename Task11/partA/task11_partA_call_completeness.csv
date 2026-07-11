@@ -1,0 +1,2 @@
+phase,expected_calls,successful_parsed_rows,api_error_rows,complete
+PART_A,1290,1290,0,True
